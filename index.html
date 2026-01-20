@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+      <title>Full stack webwesite with login $ resistretion | codehal</title>
+      <link rel="stylesheet" href="style.css" />
+      <link href="https://cdn.boxicons.com/3.0.6/fonts/basic/boxicons.min.css" rel="stylesheet" />
+      <link rel="preconnect" href="https://fonts.gstatic.com" />
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <header>
+    <a href="#" class="logo">velonet</a>
+
+    <nav>
+      <a href="#">Home</a>
+
+      <a href="#">About</a>
+      
+      <a href="#">Information</a>
+
+      <a href="#">Contact</a>
+
+    </nav>
+
+    <div class="user-auth">
+      <div class="profile-box" style="display: none;">
+        <div class="avatar-circle">C</div>
+        <div class="dropdown">
+          <a href="#">My Account</a>
+          <a href="#">Logout</a>
+
+        </div>
+      </div>
+      <button type="button" class="login-bnt-modal">Login</button>
+    </div>
+  </header>
+
+  <section>
+    <h1>Hy Developer!</h1>
+  </section>
+
+  <div class="alert-box" style="display: none;>
+    <div class=" alert sucess">
+    <i class='bx bx-check-circle'></i>
+    <span>Registration sucessful</span>
+  </div>
+  </div>
+
+  <div class="auth-modal">
+    <button type="button" class="close-bnt-modal">
+      <i class="bx bx-x"></i>
+    </button>
+
+    <div class="form-box login">
+      <h2>Login</h2>
+      <form action="">
+        <div class="input-box">
+          <input type="email" name="email" placeholder="Email" required />
+          <i class="bx bxs-envelope"></i>
+        </div>
+        <div class="input-box">
+          <input type="password" name="password" placeholder="Password" required />
+          <i class="bx bxs-lock"></i>
+        </div>
+        <button type="submit" name="login_btn" class="bnt">Login</button>
+        <p>
+          Don't have an account?<a href="#" class="register-link">Register</a>
+        </p>
+      </form>
+    </div>
+
+    <div class="form-box register">
+      <h2>Register</h2>
+      <form action="">
+        <div class="input-box">
+          <input type="email" name="email" placeholder="Email" required />
+          <i class="bx bxs-envelope"></i>
+        </div>
+        <div class="input-box">
+
+          <input type="text" name="name" placeholder="Name" required /><i class='bx  bxs-user'></i> </i>
+        </div>
+
+        <div class="input-box">
+          <input type="password" name="password" placeholder="Password" required />
+          <i class="bx bxs-lock"></i>
+        </div>
+        <button type="submit" name="Register_bnt" class="bnt">Register</button>
+        <p>
+          Alread have an account?<a href="#" class="login-link">Login</a>
+        </p>
+      </form>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
